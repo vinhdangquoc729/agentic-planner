@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+langchain
+langgraph
+openai
+python-dotenv
+cryptography
+langchain-openai
+langchain-core
